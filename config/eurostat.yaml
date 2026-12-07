@@ -1,0 +1,137 @@
+api:
+  base_url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data
+  language: EN
+  timeout: 120
+
+datasets:
+  monthly_earnings:
+    code: earn_ses_monthly
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: MEAN_E_EUR
+
+  occupational_earnings:
+    code: earn_ses22_48
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: ERN
+      unit: EUR
+      
+  demographic_earnings:
+    code: earn_ses22_20
+    filters:
+      geo: BE
+      time: "2022"
+
+  labour_cost_index:
+    code: lc_lci_r2_q
+    filters:
+      geo: BE
+      lcstruct: D11 
+      unit: I20      
+      s_adj: SCA     
+
+  monthly_earnings_median:
+    code: earn_ses_monthly
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: MED_E_EUR
+
+  monthly_earnings_first_decile:
+    code: earn_ses_monthly
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: D1_E_EUR
+
+  monthly_earnings_ninth_decile:
+    code: earn_ses_monthly
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: D9_E_EUR
+
+  tenure_earnings:
+    code: earn_ses22_24
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: ERN
+      unit: EUR
+
+  education_earnings:
+    code: earn_ses22_23
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: ERN
+      unit: EUR
+
+  age_occupational_monthly_earnings:
+    code: earn_ses22_21
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: ERN
+      unit: EUR
+
+  enterprise_size_earnings:
+    code: earn_ses22_25
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: ERN
+      unit: EUR
+
+  annual_occupational_earnings:
+    code: earn_ses22_49
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: ERN
+      unit: EUR
+
+  age_occupational_annual_earnings:
+    code: earn_ses22_28
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: ERN
+      unit: EUR
+
+  annual_earnings:
+    code: earn_ses_annual
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: MEAN_E_EUR
+
+  annual_earnings_median:
+    code: earn_ses_annual
+    filters:
+      geo: BE
+      time: "2022"
+      sex: T
+      indic_se: MED_E_EUR
+
+  annual_labour_cost_index:
+    code: lc_lci_r2_a
+    filters:
+      geo: BE
+      lcstruct: D11
+      unit: I20

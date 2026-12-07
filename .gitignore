@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local downloads, prepared data, working notebooks, and exports
+/local/

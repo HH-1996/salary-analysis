@@ -1,0 +1,3 @@
+regional_monthly_earnings:
+  url: https://bestat.statbel.fgov.be/bestat/api/views/a7a748a8-15aa-439e-8664-f024950728d7/result/CSV
+  timeout: 60

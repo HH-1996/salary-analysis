@@ -1,0 +1,38 @@
+classification: ISCO-08
+
+occupation:
+  title: Infrastructure & Network Engineer
+  primary_code: "2523"
+
+benchmark:
+  primary:
+    - "2523"  # Computer network professionals
+    - "2522"  # Systems administrators
+    - "2529"  # Other database/network professionals
+
+  aggregate:
+    - "252"   # Database and network professionals
+    - "25"    # ICT professionals
+
+  secondary:
+    - "21"    # Science and Engineering professionals
+    - "215"   # Electrotechnology Engineers
+    - "2153"  # Telecommunications Engineers
+    - "2152"  # Electronics Engineers
+    - "251"   # Software and applications developers and analytics
+    - "2511"  # Systems analyst
+    - "2512"  # Software developers
+    - "2519"  # Software and applications developers and analysts
+
+  control:
+    - "2"     # Professionals
+    - "35"    # Information and Communications technicians
+    - "351"   # Information and Communications Technology Operations and User Support Technicians
+    - "3513"  # Computer network and systems technicians
+
+eurostat:
+  dimension: isco08
+  prefix: OC
+
+source:
+  url: "https://ec.europa.eu/eurostat/cache/metadata/EN/isoc_skslf_esms.htm"
